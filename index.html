@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ru" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новогодние зеркала 2026</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+    
+    * {
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .snowflake {
+      position: fixed;
+      top: -10px;
+      z-index: 9999;
+      user-select: none;
+      cursor: default;
+      animation: snowfall linear infinite;
+      color: white;
+      font-size: 20px;
+    }
+    
+    @keyframes snowfall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100%) rotate(360deg);
+        opacity: 0.8;
+      }
+    }
+    
+    .character-popup {
+      position: fixed;
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      max-width: 300px;
+      z-index: 1000;
+      animation: slideIn 0.5s ease-out;
+    }
+    
+    @keyframes slideIn {
+      from {
+        transform: translateX(-100px);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+    
+    .character-icon {
+      font-size: 60px;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    
+    .close-popup {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: #888;
+    }
+    
+    .close-popup:hover {
+      color: #333;
+    }
+    
+    .mirror-card {
+      transition: transform 0.3s ease;
+    }
+    
+    .mirror-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .mirror-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background-color: #f0f0f0;
+      border-radius: 12px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full w-full m-0 p-0">
+  <div class="w-full h-full overflow-auto" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"><!-- Snowflakes Container -->
+   <div id="snowflakes-container"></div><!-- Header -->
+   <header class="text-center py-16 px-4">
+    <h1 id="site-title" class="text-white font-bold mb-4" style="font-size: 48px;">Новогодние зеркала 2026</h1>
+    <p id="site-subtitle" class="text-white mb-2" style="font-size: 24px;">Создаем стильные зеркала под любой интерьер</p>
+    <p id="site-tagline" class="text-white" style="font-size: 18px;">Работаем на заказ • Быстро • Качественно</p>
+   </header><!-- Santa Popup -->
+   <div id="santa-popup" class="character-popup" style="top: 120px; left: 20px;"><button class="close-popup" onclick="document.getElementById('santa-popup').style.display='none'">×</button>
+    <div class="character-icon">
+     🎅
+    </div>
+    <p id="santa-greeting" class="font-semibold mb-2" style="font-size: 18px;">Привет! 🎄</p>
+    <p id="santa-message" style="font-size: 14px;">С Новым годом! Помогу выбрать идеальное зеркало для твоего дома ✨</p>
+   </div><!-- Products Grid -->
+   <section class="max-w-7xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6"><!-- 🖼️ Зеркало №1 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/Xfq64rg3/f9b18ad4-5619-4bbe-aad6-11ff2b7a900f.jpg" alt="Зеркало №1" class="mirror-image" onerror="this.alt='Зеркало №1'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №1</p>
+     </div><!-- 🖼️ Зеркало №2 - вставьте ссылку в src="https://i.ibb.co/Z1F5Nky3/2b05151d-e297-4864-9148-af43f4ddf63b.jpg" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/Z1F5Nky3/2b05151d-e297-4864-9148-af43f4ddf63b.jpg" alt="Зеркало №2" class="mirror-image" onerror="this.alt='Зеркало №2'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №2</p>
+     </div><!-- 🖼️ Зеркало №3 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/SDX50mkk/68206f32-44ca-4f4b-97fd-2d87d90c3f93.jpg" alt="Зеркало №3" class="mirror-image" onerror="this.alt='Зеркало №3'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №3</p>
+     </div><!-- 🖼️ Зеркало №4 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/BHWw3XSg/270ed20c-22dc-4037-a549-ee37bf7044d7.jpg" alt="Зеркало №4" class="mirror-image" onerror="this.alt='Зеркало №4'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №4</p>
+     </div><!-- 🖼️ Зеркало №5 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/dJwjd5p2/e708a8b1-fbbb-4c83-9b0a-a8e07c21fe87.jpg" alt="Зеркало №5" class="mirror-image" onerror="this.alt='Зеркало №5'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №5</p>
+     </div><!-- 🖼️ Зеркало №6 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/x8fdHgng/1e7b056e-43a0-4b3e-873f-9ea389e64f26.jpg" alt="Зеркало №6" class="mirror-image" onerror="this.alt='Зеркало №6'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №6</p>
+     </div><!-- 🖼️ Зеркало №7 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/WvWHqfy3/efa18268-a88f-4db9-bd79-4c0ae2ac5f4a.jpg" alt="Зеркало №7" class="mirror-image" onerror="this.alt='Зеркало №7'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №7</p>
+     </div><!-- 🖼️ Зеркало №8 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/zWcnNZj1/bc528c62-6a50-406b-9f26-4bb49088f3d0.jpg" alt="Зеркало №8" class="mirror-image" onerror="this.alt='Зеркало №8'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №8</p>
+     </div><!-- 🖼️ Зеркало №9 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/QFyLN3My/0c6f3284-1a0b-46b3-b6f5-259f2eafe1c6.jpg" alt="Зеркало №9" class="mirror-image" onerror="this.alt='Зеркало №9'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №9</p>
+     </div><!-- 🖼️ Зеркало №10 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/cKszwHVW/82d4425e-9e44-4081-b619-3dd4f822f0d2.jpg" alt="Зеркало №10" class="mirror-image" onerror="this.alt='Зеркало №10'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №10</p>
+     </div><!-- 🖼️ Зеркало №11 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/1Gfw6z8y/af5e97d5-ef25-4294-a95e-8dc60b7aeef9.jpg" alt="Зеркало №11" class="mirror-image" onerror="this.alt='Зеркало №11'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №11</p>
+     </div><!-- 🖼️ Зеркало №12 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/TqmpfK3w/5b8aee06-5719-4e3b-b0e7-5f2b06ad2a11.jpg" alt="Зеркало №12" class="mirror-image" onerror="this.alt='Зеркало №12'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №12</p>
+     </div><!-- 🖼️ Зеркало №13 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/93tG1HtX/e49a8e0c-c85a-40dd-ad9a-b5163173fd19.jpg" alt="Зеркало №13" class="mirror-image" onerror="this.alt='Зеркало №13'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №13</p>
+     </div><!-- 🖼️ Зеркало №14 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/W45s1sv5/a9c8f82d-b4d4-49dc-b688-99279b37c02d.jpg" alt="Зеркало №14" class="mirror-image" onerror="this.alt='Зеркало №14'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №14</p>
+     </div><!-- 🖼️ Зеркало №15 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/1Yzv0CVR/4d855a25-534f-46e8-9d66-b9f74e113ec2.jpg" alt="Зеркало №15" class="mirror-image" onerror="this.alt='Зеркало №15'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №15</p>
+     </div><!-- 🖼️ Зеркало №16 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/27vt26Zz/8e7ae43b-3f27-4986-9e6c-d89c1a0a2d97.jpg" alt="Зеркало №16" class="mirror-image" onerror="this.alt='Зеркало №16'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №16</p>
+     </div><!-- 🖼️ Зеркало №17 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/cSctjg1K/6fe72747-b6f3-43d6-b0bf-742ae45975cf.jpg" alt="Зеркало №17" class="mirror-image" onerror="this.alt='Зеркало №17'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №17</p>
+     </div><!-- 🖼️ Зеркало №18 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/V02kJjgr/43402ea6-5b79-43fd-90a7-b7d128d8e483.jpg" alt="Зеркало №18" class="mirror-image" onerror="this.alt='Зеркало №18'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №18</p>
+     </div><!-- 🖼️ Зеркало №19 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/1f47M802/04fb0191-200c-462d-adfd-07e112963518.jpg" alt="Зеркало №19" class="mirror-image" onerror="this.alt='Зеркало №19'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №19</p>
+     </div><!-- 🖼️ Зеркало №20 - вставьте ссылку в src="" -->
+     <div class="mirror-card bg-white rounded-2xl p-4 shadow-lg">
+      <div class="aspect-[2/3] mb-3"><img src="https://i.ibb.co/9mmnVDxK/a2328555-da0c-4c97-a823-1eeb12eaea3d.jpg" alt="Зеркало №20" class="mirror-image" onerror="this.alt='Зеркало №20'; this.style.display='block';">
+      </div>
+      <p class="text-center font-semibold" style="font-size: 16px;">Зеркало №20</p>
+     </div>
+    </div>
+   </section><!-- Snegurochka Popup -->
+   <div id="snegurochka-popup" class="character-popup" style="top: 800px; right: 20px; display: none;"><button class="close-popup" onclick="document.getElementById('snegurochka-popup').style.display='none'">×</button>
+    <div class="character-icon">
+     👩‍🎄
+    </div>
+    <p id="snegurochka-message" style="font-size: 14px;">Мы изготавливаем зеркала любой формы и размера. Под заказ, под интерьер, под твои желания. Работаем аккуратно и с любовью ❄️</p>
+   </div><!-- About Section -->
+   <section class="max-w-4xl mx-auto px-4 py-12 text-center">
+    <div class="bg-white rounded-3xl p-8 shadow-2xl">
+     <h2 id="about-title" class="font-bold mb-4" style="font-size: 32px; color: #667eea;">О нашей компании</h2>
+     <p id="about-text" class="text-gray-700" style="font-size: 18px; line-height: 1.8;">Мы занимаемся изготовлением зеркал на заказ. Любые формы, размеры и дизайн. Подходим индивидуально к каждому клиенту.</p>
+     <div class="mt-6 flex items-center justify-center text-gray-700" style="font-size: 20px;"><span class="mr-2">📍</span> <span id="address-text">Адрес: Матрасова 4</span>
+     </div>
+    </div>
+   </section><!-- Contact Section with Snowman -->
+   <section class="max-w-4xl mx-auto px-4 py-12">
+    <div class="bg-white rounded-3xl p-8 shadow-2xl text-center">
+     <div class="text-center mb-6" style="font-size: 80px;">
+      ⛄
+     </div>
+     <p id="snowman-message" class="text-gray-700 mb-8" style="font-size: 16px; line-height: 1.8;">Напиши нам в WhatsApp — мы подберем для тебя подходящее зеркало 😊<br><br>
+      А в Instagram ты можешь посмотреть все наши работы и новинки!</p>
+     <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="https://wa.me/+996501440237" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold transition-all" id="whatsapp-btn" style="background-color: #25D366; color: white; font-size: 16px;"> <span style="font-size: 24px; margin-right: 8px;">📱</span> <span id="whatsapp-text">Написать в WhatsApp</span> </a> <a href="https://instagram.com/zerkalo_ideal" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold transition-all" id="instagram-btn" style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; font-size: 16px;"> <span style="font-size: 24px; margin-right: 8px;">📸</span> <span id="instagram-text">Перейти в Instagram</span> </a>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="text-center py-8 px-4">
+    <p id="footer-text" class="text-white" style="font-size: 14px;">© 2026 • Зеркала на заказ • Все права защищены</p>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      site_title: "Новогодние зеркала 2026",
+      site_subtitle: "Создаем стильные зеркала под любой интерьер",
+      site_tagline: "Работаем на заказ • Быстро • Качественно",
+      santa_greeting: "Привет! 🎄",
+      santa_message: "С Новым годом! Помогу выбрать идеальное зеркало для твоего дома ✨",
+      snegurochka_message: "Мы изготавливаем зеркала любой формы и размера. Под заказ, под интерьер, под твои желания. Работаем аккуратно и с любовью ❄️",
+      about_title: "О нашей компании",
+      about_text: "Мы занимаемся изготовлением зеркал на заказ. Любые формы, размеры и дизайн. Подходим индивидуально к каждому клиенту.",
+      address_text: "Адрес: Матрасова 4",
+      snowman_message: "Напиши нам в WhatsApp — мы подберем для тебя подходящее зеркало 😊\n\nА в Instagram ты можешь посмотреть все наши работы и новинки!",
+      whatsapp_button: "Написать в WhatsApp",
+      instagram_button: "Перейти в Instagram",
+      footer_text: "© 2026 • Зеркала на заказ • Все права защищены",
+      header_color: "#667eea",
+      card_color: "#ffffff",
+      text_color: "#1f2937",
+      primary_button_color: "#25D366",
+      secondary_button_color: "#bc1888",
+      font_family: "Montserrat",
+      font_size: 16
+    };
+    
+    function createSnowflakes() {
+      const container = document.getElementById('snowflakes-container');
+      for (let i = 0; i < 50; i++) {
+        const snowflake = document.createElement('div');
+        snowflake.className = 'snowflake';
+        snowflake.textContent = '❄';
+        snowflake.style.left = Math.random() * 100 + '%';
+        snowflake.style.animationDuration = (Math.random() * 3 + 2) + 's';
+        snowflake.style.animationDelay = Math.random() * 5 + 's';
+        snowflake.style.fontSize = (Math.random() * 10 + 15) + 'px';
+        container.appendChild(snowflake);
+      }
+    }
+    
+    window.addEventListener('scroll', function() {
+      const scrollY = window.scrollY;
+      const snegurochkaPopup = document.getElementById('snegurochka-popup');
+      
+      if (scrollY > 600 && snegurochkaPopup.style.display === 'none') {
+        snegurochkaPopup.style.display = 'block';
+      }
+    });
+    
+    async function onConfigChange(config) {
+      const baseFont = config.font_family || defaultConfig.font_family;
+      const baseFontStack = 'Montserrat, Arial, sans-serif';
+      const fontSize = config.font_size || defaultConfig.font_size;
+      
+      document.getElementById('site-title').textContent = config.site_title || defaultConfig.site_title;
+      document.getElementById('site-title').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('site-title').style.fontSize = `${fontSize * 3}px`;
+      
+      document.getElementById('site-subtitle').textContent = config.site_subtitle || defaultConfig.site_subtitle;
+      document.getElementById('site-subtitle').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('site-subtitle').style.fontSize = `${fontSize * 1.5}px`;
+      
+      document.getElementById('site-tagline').textContent = config.site_tagline || defaultConfig.site_tagline;
+      document.getElementById('site-tagline').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('site-tagline').style.fontSize = `${fontSize * 1.125}px`;
+      
+      document.getElementById('santa-greeting').textContent = config.santa_greeting || defaultConfig.santa_greeting;
+      document.getElementById('santa-greeting').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('santa-greeting').style.fontSize = `${fontSize * 1.125}px`;
+      
+      document.getElementById('santa-message').textContent = config.santa_message || defaultConfig.santa_message;
+      document.getElementById('santa-message').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('santa-message').style.fontSize = `${fontSize * 0.875}px`;
+      
+      document.getElementById('snegurochka-message').textContent = config.snegurochka_message || defaultConfig.snegurochka_message;
+      document.getElementById('snegurochka-message').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('snegurochka-message').style.fontSize = `${fontSize * 0.875}px`;
+      
+      document.getElementById('about-title').textContent = config.about_title || defaultConfig.about_title;
+      document.getElementById('about-title').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('about-title').style.fontSize = `${fontSize * 2}px`;
+      document.getElementById('about-title').style.color = config.header_color || defaultConfig.header_color;
+      
+      document.getElementById('about-text').textContent = config.about_text || defaultConfig.about_text;
+      document.getElementById('about-text').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('about-text').style.fontSize = `${fontSize * 1.125}px`;
+      document.getElementById('about-text').style.color = config.text_color || defaultConfig.text_color;
+      
+      document.getElementById('address-text').textContent = config.address_text || defaultConfig.address_text;
+      document.getElementById('address-text').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('address-text').style.fontSize = `${fontSize * 1.25}px`;
+      document.getElementById('address-text').style.color = config.text_color || defaultConfig.text_color;
+      
+      const snowmanMsg = config.snowman_message || defaultConfig.snowman_message;
+      document.getElementById('snowman-message').innerHTML = snowmanMsg.replace(/\n\n/g, '<br><br>');
+      document.getElementById('snowman-message').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('snowman-message').style.fontSize = `${fontSize}px`;
+      document.getElementById('snowman-message').style.color = config.text_color || defaultConfig.text_color;
+      
+      document.getElementById('whatsapp-text').textContent = config.whatsapp_button || defaultConfig.whatsapp_button;
+      document.getElementById('whatsapp-text').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('whatsapp-text').style.fontSize = `${fontSize}px`;
+      document.getElementById('whatsapp-btn').style.backgroundColor = config.primary_button_color || defaultConfig.primary_button_color;
+      
+      document.getElementById('instagram-text').textContent = config.instagram_button || defaultConfig.instagram_button;
+      document.getElementById('instagram-text').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('instagram-text').style.fontSize = `${fontSize}px`;
+      
+      document.getElementById('footer-text').textContent = config.footer_text || defaultConfig.footer_text;
+      document.getElementById('footer-text').style.fontFamily = `${baseFont}, ${baseFontStack}`;
+      document.getElementById('footer-text').style.fontSize = `${fontSize * 0.875}px`;
+      
+      document.querySelectorAll('.character-popup').forEach(popup => {
+        popup.style.backgroundColor = config.card_color || defaultConfig.card_color;
+      });
+      
+      const headerGradient = `linear-gradient(135deg, ${config.header_color || defaultConfig.header_color} 0%, #764ba2 100%)`;
+      document.querySelector('body > div').style.background = headerGradient;
+      
+      document.querySelectorAll('.mirror-card p').forEach(p => {
+        p.style.color = config.text_color || defaultConfig.text_color;
+        p.style.fontSize = `${fontSize}px`;
+      });
+    }
+    
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.header_color || defaultConfig.header_color,
+              set: (value) => {
+                config.header_color = value;
+                window.elementSdk.setConfig({ header_color: value });
+              }
+            },
+            {
+              get: () => config.card_color || defaultConfig.card_color,
+              set: (value) => {
+                config.card_color = value;
+                window.elementSdk.setConfig({ card_color: value });
+              }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => config.primary_button_color || defaultConfig.primary_button_color,
+              set: (value) => {
+                config.primary_button_color = value;
+                window.elementSdk.setConfig({ primary_button_color: value });
+              }
+            },
+            {
+              get: () => config.secondary_button_color || defaultConfig.secondary_button_color,
+              set: (value) => {
+                config.secondary_button_color = value;
+                window.elementSdk.setConfig({ secondary_button_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => {
+              config.font_family = value;
+              window.elementSdk.setConfig({ font_family: value });
+            }
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (value) => {
+              config.font_size = value;
+              window.elementSdk.setConfig({ font_size: value });
+            }
+          }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["site_title", config.site_title || defaultConfig.site_title],
+          ["site_subtitle", config.site_subtitle || defaultConfig.site_subtitle],
+          ["site_tagline", config.site_tagline || defaultConfig.site_tagline],
+          ["santa_greeting", config.santa_greeting || defaultConfig.santa_greeting],
+          ["santa_message", config.santa_message || defaultConfig.santa_message],
+          ["snegurochka_message", config.snegurochka_message || defaultConfig.snegurochka_message],
+          ["about_title", config.about_title || defaultConfig.about_title],
+          ["about_text", config.about_text || defaultConfig.about_text],
+          ["address_text", config.address_text || defaultConfig.address_text],
+          ["snowman_message", config.snowman_message || defaultConfig.snowman_message],
+          ["whatsapp_button", config.whatsapp_button || defaultConfig.whatsapp_button],
+          ["instagram_button", config.instagram_button || defaultConfig.instagram_button],
+          ["footer_text", config.footer_text || defaultConfig.footer_text]
+        ])
+      });
+    }
+    
+    createSnowflakes();
+  </script><img src="https://ваш-сайт.com/зеркало1.jpg" alt="Зеркало №1" ...>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b7072a1b7b60db3',t:'MTc2NzI1NDA1Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
